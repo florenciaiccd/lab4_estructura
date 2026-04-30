@@ -43,10 +43,14 @@ TreeNode * createTreeNode(void* key, void * value) {
 // Reserve memoria, inicialice el resto de variables y retorne el mapa.
     
 TreeMap * createTreeMap(int (*lower_than) (void* key1, void* key2)) {
+    TreeMap * Mapa = calloc(sizeof(TreeMap));
+    Mapa -> root = NULL;
+    Mapa -> current = NULL;
+    
     
 
     //map->lower_than = lower_than;
-    return NULL;
+    return Mapa;
 }
 
 // 2. Implemente la función Pair* searchTreeMap(TreeMap* tree, void* key), 
