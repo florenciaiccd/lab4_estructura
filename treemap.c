@@ -60,7 +60,7 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
         return NULL;
     }
 
-    tree -> current = tree -> root;
+    TreeNode * current = tree -> root;
     while(tree -> current != NULL){
         if(tree -> pair -> key = key){
             return tree -> pair;
