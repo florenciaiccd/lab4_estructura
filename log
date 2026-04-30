@@ -84,3 +84,16 @@ treemap.c:72:28: error: ‘TreeMap’ has no member named ‘right’
    72 |             current = tree -> right;
       |                            ^~
 562b977
+Thu Apr 30 08:47:27 PM UTC 2026: 
+ treemap.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:4:
+treemap.c: In function ‘searchTreeMap’:
+treemap.c:65:41: error: ‘TreeMap’ has no member named ‘pair’
+   65 |         if(is_equal(tree, current, tree -> pair -> key)){
+      |                                         ^~
+treemap.c:68:45: error: ‘TreeMap’ has no member named ‘pair’
+   68 |         if(tree -> lower_than(current, tree -> pair -> key)){
+      |                                             ^~
+2847146

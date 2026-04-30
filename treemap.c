@@ -66,10 +66,10 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
             return current -> pair;
         }
         if(tree -> lower_than(current, tree -> pair -> key)){
-            current = tree -> left;
+            current = current -> left;
         }
         else{
-            current = tree -> right;
+            current = current -> right;
         }
     }
     
