@@ -62,10 +62,10 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
 
     TreeNode * current = tree -> root;
     while( current != NULL){
-        if(is_equal(tree, current, tree -> pair -> key)){
+        if(is_equal(tree, current, current -> pair -> key)){
             return current -> pair;
         }
-        if(tree -> lower_than(current, tree -> pair -> key)){
+        if(tree -> lower_than(current, current -> pair -> key)){
             current = current -> left;
         }
         else{
