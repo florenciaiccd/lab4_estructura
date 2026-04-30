@@ -18,3 +18,14 @@ Thu Apr 30 08:27:41 PM UTC 2026:
  tests:  3|8
 total_score: 0/60
 16f0763
+Thu Apr 30 08:28:41 PM UTC 2026: 
+ treemap.c | 4 +---
+ 1 file changed, 1 insertion(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:4:
+treemap.c: In function ‘createTreeMap’:
+treemap.c:50:5: error: ‘map’ undeclared (first use in this function)
+   50 |     map->lower_than = lower_than;
+      |     ^~~
+treemap.c:50:5: note: each undeclared identifier is reported only once for each function it appears in
+207a27a
