@@ -47,7 +47,7 @@ TreeMap * createTreeMap(int (*lower_than) (void* key1, void* key2)) {
     Mapa -> root = NULL;
     Mapa -> current = NULL;
     
-    map->lower_than = lower_than;
+    Mapa->lower_than = lower_than;
     return Mapa;
 }
 
