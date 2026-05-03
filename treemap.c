@@ -83,10 +83,10 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
 // Luego crear el nuevo nodo y enlazarlo. Si la clave del dato ya existe retorne sin hacer nada (recuerde que el mapa no permite claves repetidas).
 
 void insertTreeMap(TreeMap * tree, void* key, void * value) {
+    TreeNode * current = tree -> root;
     
     if(tree -> root == NULL){
         TreeNode * nodo = createTreeNode(key, value);
-        TreeNode * current = tree -> root;
 
         tree -> root = nodo;
         tree -> current = current;
