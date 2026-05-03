@@ -158,7 +158,7 @@ TreeNode * minimum(TreeNode * x){
 void removeNode(TreeMap * tree, TreeNode* node) {
     TreeNode * parent = node -> parent;
 
-    
+    //no tiene hijos pipipi
     if(node -> left == NULL && node -> right == NULL){
         if(tree -> root != node){
             if(parent -> left == node){
@@ -173,6 +173,16 @@ void removeNode(TreeMap * tree, TreeNode* node) {
         }
     }
 
+    // tiene un hijo O:
+    if(node -> left != NULL || node -> right != NULL){
+        if(node -> left != NULL){
+            parent -> left = node -> left; 
+        }
+            
+        else if(node -> right != NULL){
+            parent -> right = node -> right;
+        }
+    }
 
 }
 
