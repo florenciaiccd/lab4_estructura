@@ -177,13 +177,11 @@ void removeNode(TreeMap * tree, TreeNode* node) {
     if(node -> left == NULL || node -> right == NULL){
         if(node -> left != NULL){
             parent -> left = node -> left; 
-        }
-            
-        else if(node -> right != NULL){
+        } 
+        else{
             parent -> right = node -> right;
         }
     }
-    free(node);
 
 }
 
