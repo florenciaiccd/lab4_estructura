@@ -201,3 +201,22 @@ Sun May  3 02:49:48 PM UTC 2026:
  tests:  11|6
 total_score: 15/60
 bafc30d
+Sun May  3 03:04:14 PM UTC 2026: 
+ treemap.c | 23 ++++++++++++++++++++++-
+ 1 file changed, 22 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:4:
+treemap.c: In function ‘insertTreeMap’:
+treemap.c:101:20: error: ‘return’ with a value, in function returning void [-Wreturn-mismatch]
+  101 |             return NULL;
+      |                    ^~~~
+treemap.c:85:6: note: declared here
+   85 | void insertTreeMap(TreeMap * tree, void* key, void * value) {
+      |      ^~~~~~~~~~~~~
+treemap.c:105:39: error: expected ‘;’ before ‘}’ token
+  105 |                 current -> left = nodo
+      |                                       ^
+      |                                       ;
+  106 |             }
+      |             ~                          
+7a0bb5c
