@@ -64,7 +64,7 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
     
     while(current != NULL){
         if(is_equal(tree, key, current -> pair -> key)){
-            current = current -> pair -> key;
+            current = key;
             return current -> pair;
         }
         if (tree -> lower_than(key, current -> pair -> key)){
