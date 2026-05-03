@@ -175,14 +175,24 @@ void removeNode(TreeMap * tree, TreeNode* node) {
 
     // tiene un hijo O:
     if(node -> left == NULL || node -> right == NULL){
-        if(node -> left != NULL){
-            parent -> left = node -> left; 
-        } 
+        if(tree -> root != node){
+            if(node -> left != NULL){
+                parent -> left = node -> left; 
+            } 
+            else{
+                parent -> right = node -> right;
+            }
+        }
+
         else{
-            parent -> right = node -> right;
+            if(node -> left != NULL){
+                tree -> root = node -> left; 
+            } 
+            else{
+                    tree -> root = node -> right;
+            }
         }
     }
-
 }
 
 void eraseTreeMap(TreeMap * tree, void* key){
