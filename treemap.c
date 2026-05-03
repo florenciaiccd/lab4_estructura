@@ -174,7 +174,7 @@ void removeNode(TreeMap * tree, TreeNode* node) {
     }
 
     // tiene un hijo O:
-    if(node -> left != NULL || node -> right != NULL){
+    if(node -> left == NULL || node -> right == NULL){
         if(node -> left != NULL){
             parent -> left = node -> left; 
         }
