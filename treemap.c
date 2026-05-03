@@ -103,7 +103,7 @@ void insertTreeMap(TreeMap * tree, void* key, void * value) {
         if (tree -> lower_than(key, current -> pair -> key)){
             if(current-> left == NULL){
                 current -> left = nodo;
-                current ->left -> parent = tree -> current;
+                nodo -> parent = tree -> current;
             }
             else{
                 current = current -> left;
@@ -112,7 +112,7 @@ void insertTreeMap(TreeMap * tree, void* key, void * value) {
         else{
             if(current -> right == NULL){
                 current -> right = nodo;
-                current ->right -> parent = tree -> current;
+                nodo -> parent = tree -> current;
             }
             else{
                 current = current -> right;
