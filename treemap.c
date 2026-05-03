@@ -183,6 +183,7 @@ void removeNode(TreeMap * tree, TreeNode* node) {
             parent -> right = node -> right;
         }
     }
+    free(node);
 
 }
 
