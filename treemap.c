@@ -87,6 +87,9 @@ void insertTreeMap(TreeMap * tree, void* key, void * value) {
     if(tree -> root == NULL){
         TreeNode * nodo = createTreeNode(key, value);
         TreeNode * current = tree -> root;
+
+        tree -> root = nodo;
+        tree -> current = current;
     }
 
     
