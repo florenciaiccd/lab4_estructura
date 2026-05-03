@@ -64,7 +64,7 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
     
     while(current != NULL){
         if(is_equal(tree, key, current -> pair -> key)){
-            current = key;
+            tree -> current = current;
             return current -> pair;
         }
         if (tree -> lower_than(key, current -> pair -> key)){
@@ -74,7 +74,6 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
             current = current -> right;
         }
     }
-    
     return NULL;
 }
 
@@ -84,6 +83,11 @@ Pair * searchTreeMap(TreeMap * tree, void* key) {
 // Luego crear el nuevo nodo y enlazarlo. Si la clave del dato ya existe retorne sin hacer nada (recuerde que el mapa no permite claves repetidas).
 
 void insertTreeMap(TreeMap * tree, void* key, void * value) {
+    
+    if(tree -> root == NULL){
+        
+    }
+
     
     
 
