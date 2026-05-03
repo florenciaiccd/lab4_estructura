@@ -102,7 +102,7 @@ void insertTreeMap(TreeMap * tree, void* key, void * value) {
         }
         if (tree -> lower_than(key, current -> pair -> key)){
             if(current-> left == NULL){
-                current -> left = nodo
+                current -> left = nodo;
             }
             else{
                 current = current -> left;
