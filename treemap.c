@@ -200,12 +200,12 @@ void removeNode(TreeMap * tree, TreeNode* node) {
     else{
         TreeNode * minimo = minimum(node -> right);
         int key_minimo = minimo -> pair -> key;
-        void * data_minimo = minimo -> pair -> data;
+        void * value_minimo = minimo -> pair -> value;
         
         delete(tree, minimo);
 
         node -> pair ->key = key_minimo;
-        node -> pair -> data = data_minimo;
+        node -> pair -> value = value_minimo;
     }
 
 void eraseTreeMap(TreeMap * tree, void* key){
