@@ -240,7 +240,7 @@ Pair * firstTreeMap(TreeMap * tree) {
 
 Pair * nextTreeMap(TreeMap * tree) {
     if(tree -> current -> right != NULL){
-        siguiente = minimum(tree -> current -> right);
+        TreeNode * siguiente = minimum(tree -> current -> right);
         return siguiente -> pair;
     }
     
