@@ -253,6 +253,10 @@ Pair * nextTreeMap(TreeMap * tree) {
         siguiente2 = siguiente2->parent;
 
         tree -> current = siguiente2;
+
+        if(siguiente2 == NULL){
+            return NULL;
+        }
         
         return tree -> current -> pair;
     }
