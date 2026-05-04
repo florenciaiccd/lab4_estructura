@@ -231,7 +231,7 @@ Pair * firstTreeMap(TreeMap * tree) {
     TreeNode * current = tree -> root;
         
     else{
-        return current;
+        return current -> pair;
     }
     
     return NULL;
