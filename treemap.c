@@ -270,6 +270,17 @@ Pair * nextTreeMap(TreeMap * tree) {
 // Finalmente retorne el par del nodo ub_node.
 
 Pair * upperBound(TreeMap * tree, void* key) {
+    TreeNode * current = tree -> root;
+
+    while(current != NULL){
+        if(is_equal(tree, key, current -> pair -> key))
+            tree -> current = current;
+            return current -> pair;
+    }
+
+
+
+    
     return NULL;
 }
 
