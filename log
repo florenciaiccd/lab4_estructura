@@ -377,3 +377,14 @@ Sun May  3 11:57:56 PM UTC 2026:
  tests:  16|4
 total_score: 28/60
 6db3894
+Mon May  4 12:03:25 AM UTC 2026: 
+ treemap.c | 17 ++++++++---------
+ 1 file changed, 8 insertions(+), 9 deletions(-)
+Compilation failed
+In file included from test.c:4:
+treemap.c: In function ‘removeNode’:
+treemap.c:178:20: error: variable ‘hijo’ set but not used [-Werror=unused-but-set-variable]
+  178 |         TreeNode * hijo;
+      |                    ^~~~
+cc1: all warnings being treated as errors
+91259f1
