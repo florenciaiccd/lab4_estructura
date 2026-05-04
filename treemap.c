@@ -196,6 +196,19 @@ void removeNode(TreeMap * tree, TreeNode* node) {
     }
 }
 
+
+    //tiene dos hijos ostias
+    else{
+        TreeNode * minimo = minimum(node -> right);
+        int key_minimo = minimo -> key;
+        void * data_minimo = minimo -> data;
+        
+        delete(tree, minimo);
+
+        node -> key = key_minimo;
+        node -> data = data_minimo;
+    }
+
 void eraseTreeMap(TreeMap * tree, void* key){
     if (tree == NULL || tree->root == NULL) return;
 
