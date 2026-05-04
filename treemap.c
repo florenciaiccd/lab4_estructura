@@ -231,11 +231,10 @@ Pair * firstTreeMap(TreeMap * tree) {
     }
    
     else{
-        tree -> current = current;
-        return current -> pair;
+        TreeNode * primero = minimum(current);
+        return primero;
     }
     
-    return NULL;
 }
 
 Pair * nextTreeMap(TreeMap * tree) {
