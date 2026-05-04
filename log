@@ -604,3 +604,9 @@ treemap.c:235:16: error: returning ‘TreeNode *’ from a function with incompa
   235 |         return primero;
       |                ^~~~~~~
 01cde75
+Mon May  4 12:42:31 AM UTC 2026: 
+ treemap.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  20|2
+total_score: 40/60
+c9560b2
