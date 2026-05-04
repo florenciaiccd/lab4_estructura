@@ -252,7 +252,7 @@ Pair * nextTreeMap(TreeMap * tree) {
         }
         siguiente2 = siguiente2->parent;
 
-        tree -> current = siguiente2
+        tree -> current = siguiente2;
         
         return current -> pair;
     }
