@@ -186,9 +186,11 @@ void removeNode(TreeMap * tree, TreeNode* node) {
         if(tree -> root != node){
             if(parent -> left == node){
                 parent -> left = hijo;
+                hijo -> parent = parent;
             }
             else{
                 parent -> right = hijo;
+                hijo -> parent = parent;
             } 
         }
     }
