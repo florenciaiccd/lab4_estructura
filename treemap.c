@@ -199,13 +199,13 @@ void removeNode(TreeMap * tree, TreeNode* node) {
     //tiene dos hijos ostias
     else{
         TreeNode * minimo = minimum(node -> right);
-        int key_minimo = minimo -> key;
-        void * data_minimo = minimo -> data;
+        int key_minimo = minimo -> pair -> key;
+        void * data_minimo = minimo -> pair -> data;
         
         delete(tree, minimo);
 
-        node -> key = key_minimo;
-        node -> data = data_minimo;
+        node -> pair ->key = key_minimo;
+        node -> pair -> data = data_minimo;
     }
 
 void eraseTreeMap(TreeMap * tree, void* key){
