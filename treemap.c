@@ -202,7 +202,7 @@ void removeNode(TreeMap * tree, TreeNode* node) {
         int key_minimo = minimo -> pair -> key;
         void * value_minimo = minimo -> pair -> value;
         
-        delete(tree, minimo);
+        removeNode(tree, minimo);
 
         node -> pair ->key = key_minimo;
         node -> pair -> value = value_minimo;
