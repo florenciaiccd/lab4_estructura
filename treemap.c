@@ -279,11 +279,11 @@ Pair * upperBound(TreeMap * tree, void* key) {
             return current -> pair;
         }
         else{
-            if(key < current -> key){
+            if(key < current -> pair -> key){
                 ub_node = current;
                 current = current -> left;
             }
-            else if(key > current -> key){
+            else if(key > current -> pair -> key){
                 current = current -> right;
             }
         }
