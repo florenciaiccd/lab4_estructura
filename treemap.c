@@ -224,12 +224,12 @@ void eraseTreeMap(TreeMap * tree, void* key){
 // Recuerde actualizar este puntero.
 
 Pair * firstTreeMap(TreeMap * tree) {
+    TreeNode * current = tree -> root;
+    
     if(tree -> root == NULL){
         return NULL;
     }
-
-    TreeNode * current = tree -> root;
-        
+   
     else{
         return current -> pair;
     }
