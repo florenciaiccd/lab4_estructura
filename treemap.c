@@ -241,6 +241,7 @@ Pair * firstTreeMap(TreeMap * tree) {
 Pair * nextTreeMap(TreeMap * tree) {
     if(tree -> current -> right != NULL){
         TreeNode * siguiente = minimum(tree -> current -> right);
+        tree -> current = siguiente;
         return siguiente -> pair;
     }
 
@@ -249,7 +250,11 @@ Pair * nextTreeMap(TreeMap * tree) {
         while(siguiente2 -> parent != NULL && siguiente2 -> parent ->right == siguiente2){
             siguiente2 = siguiente2 -> parent;
         }
-        return siguiente2 -> pair;
+        siguiente2 = siguiente2->parent;
+
+        tree -> current = siguiente2
+        
+        return current -> pair;
     }
     
     return NULL;

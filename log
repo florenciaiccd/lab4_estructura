@@ -681,3 +681,17 @@ Mon May  4 12:55:01 AM UTC 2026:
  tests:  22|2
 total_score: 43/60
 4b5abbe
+Mon May  4 01:00:01 AM UTC 2026: 
+ treemap.c | 7 ++++++-
+ 1 file changed, 6 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:4:
+treemap.c: In function ‘nextTreeMap’:
+treemap.c:255:37: error: expected ‘;’ before ‘return’
+  255 |         tree -> current = siguiente2
+      |                                     ^
+      |                                     ;
+  256 | 
+  257 |         return current -> pair;
+      |         ~~~~~~                       
+72400f1
