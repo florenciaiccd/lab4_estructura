@@ -254,7 +254,7 @@ Pair * nextTreeMap(TreeMap * tree) {
 
         tree -> current = siguiente2;
         
-        return current -> pair;
+        return tree -> current -> pair;
     }
     
     return NULL;
