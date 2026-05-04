@@ -185,10 +185,10 @@ void removeNode(TreeMap * tree, TreeNode* node) {
 
         if(tree -> root != node){
             if(parent -> left == node){
-                parent -> left = node -> left;
+                parent -> left = hijo;
             }
             else{
-                parent -> right = node -> right;
+                parent -> right = hijo;
             } 
         }
     }
