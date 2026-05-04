@@ -207,6 +207,7 @@ void removeNode(TreeMap * tree, TreeNode* node) {
         node -> pair ->key = key_minimo;
         node -> pair -> value = value_minimo;
     }
+}
 
 void eraseTreeMap(TreeMap * tree, void* key){
     if (tree == NULL || tree->root == NULL) return;
