@@ -243,7 +243,14 @@ Pair * nextTreeMap(TreeMap * tree) {
         TreeNode * siguiente = minimum(tree -> current -> right);
         return siguiente -> pair;
     }
-    
+
+    else{
+        TreeNode * siguiente2 = tree -> current;
+        while(siguiente2 -> parent != NULL && siguiente2 -> parent ->right == siguiente2){
+            siguiente2 = siguiente2 -> parent;
+        }
+        return siguiente -> parent;
+    }
     
     return NULL;
 }
