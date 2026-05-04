@@ -199,7 +199,7 @@ void removeNode(TreeMap * tree, TreeNode* node) {
     //tiene dos hijos ostias
     else{
         TreeNode * minimo = minimum(node -> right);
-        int key_minimo = minimo -> pair -> key;
+        void * key_minimo = minimo -> pair -> key;
         void * value_minimo = minimo -> pair -> value;
         
         removeNode(tree, minimo);
