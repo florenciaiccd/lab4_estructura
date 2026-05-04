@@ -232,15 +232,15 @@ Pair * firstTreeMap(TreeMap * tree) {
    
     else{
         TreeNode * primero = minimum(current);
-        current = primero;
+        tree -> current = primero;
         return primero -> pair;
     }
     
 }
 
 Pair * nextTreeMap(TreeMap * tree) {
-    if(current -> right != NULL){
-        siguiente = minimum(current -> right);
+    if(tree -> current -> right != NULL){
+        siguiente = minimum(tree -> current -> right);
         return siguiente -> pair;
     }
     
