@@ -271,17 +271,24 @@ Pair * nextTreeMap(TreeMap * tree) {
 
 Pair * upperBound(TreeMap * tree, void* key) {
     TreeNode * current = tree -> root;
+    TreeNode * ub_node = NULL;
 
     while(current != NULL){
-        if(is_equal(tree, key, current -> pair -> key))
+        if(is_equal(tree, key, current -> pair -> key)){
             tree -> current = current;
             return current -> pair;
+        }
+        else{
+            if(key < current -> key){
+                ub_node = current;
+                current = current -> left;
+            }
+            else if(key > current -> key){
+                current = current -> right;
+            }
+        }
     }
-
-
-
-    
-    return NULL;
+    return ub_node ->pair;
 }
 
 

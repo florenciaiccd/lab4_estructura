@@ -731,3 +731,16 @@ treemap.c:278:13: note: ...this statement, but the latter is misleadingly indent
       |             ^~~~~~
 cc1: all warnings being treated as errors
 2f6b024
+Mon May  4 01:25:25 AM UTC 2026: 
+ treemap.c | 19 +++++++++++++------
+ 1 file changed, 13 insertions(+), 6 deletions(-)
+Compilation failed
+In file included from test.c:4:
+treemap.c: In function ‘upperBound’:
+treemap.c:282:30: error: ‘TreeNode’ has no member named ‘key’
+  282 |             if(key < current -> key){
+      |                              ^~
+treemap.c:286:35: error: ‘TreeNode’ has no member named ‘key’
+  286 |             else if(key > current -> key){
+      |                                   ^~
+3208a2b
