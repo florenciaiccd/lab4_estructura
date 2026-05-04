@@ -194,7 +194,6 @@ void removeNode(TreeMap * tree, TreeNode* node) {
             } 
         }
     }
-}
 
 
     //tiene dos hijos ostias

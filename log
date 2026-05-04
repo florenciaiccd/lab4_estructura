@@ -409,3 +409,36 @@ treemap.c:201:5: error: expected identifier or ‘(’ before ‘else’
   201 |     else{
       |     ^~~~
 5a3dae0
+Mon May  4 12:23:57 AM UTC 2026: 
+ treemap.c | 1 -
+ 1 file changed, 1 deletion(-)
+Compilation failed
+In file included from test.c:4:
+treemap.c: In function ‘removeNode’:
+treemap.c:202:33: error: ‘TreeNode’ has no member named ‘key’
+  202 |         int key_minimo = minimo -> key;
+      |                                 ^~
+treemap.c:203:37: error: ‘TreeNode’ has no member named ‘data’
+  203 |         void * data_minimo = minimo -> data;
+      |                                     ^~
+treemap.c:205:9: error: implicit declaration of function ‘delete’ [-Wimplicit-function-declaration]
+  205 |         delete(tree, minimo);
+      |         ^~~~~~
+treemap.c:207:14: error: ‘TreeNode’ has no member named ‘key’
+  207 |         node -> key = key_minimo;
+      |              ^~
+treemap.c:208:14: error: ‘TreeNode’ has no member named ‘data’
+  208 |         node -> data = data_minimo;
+      |              ^~
+test.c:503:5: error: ‘main’ is normally a non-static function [-Werror=main]
+  503 | int main( int argc, char *argv[] ) {
+      |     ^~~~
+test.c:606:1: error: expected declaration or statement at end of input
+  606 | }
+      | ^
+test.c: At top level:
+test.c:503:5: error: ‘main’ defined but not used [-Werror=unused-function]
+  503 | int main( int argc, char *argv[] ) {
+      |     ^~~~
+cc1: all warnings being treated as errors
+a178c24
