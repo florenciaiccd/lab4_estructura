@@ -249,7 +249,7 @@ Pair * nextTreeMap(TreeMap * tree) {
         while(siguiente2 -> parent != NULL && siguiente2 -> parent ->right == siguiente2){
             siguiente2 = siguiente2 -> parent;
         }
-        return siguiente2 -> parent;
+        return siguiente2 -> parent -> pair;
     }
     
     return NULL;
