@@ -228,8 +228,10 @@ Pair * firstTreeMap(TreeMap * tree) {
         return NULL;
     }
 
+    TreeNode * current = tree -> root;
+        
     else{
-        return tree -> root;
+        return current;
     }
     
     return NULL;
