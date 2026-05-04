@@ -239,7 +239,11 @@ Pair * firstTreeMap(TreeMap * tree) {
 }
 
 Pair * nextTreeMap(TreeMap * tree) {
-
+    if(current -> right != NULL){
+        siguiente = minimum(current -> right);
+        return siguiente -> pair;
+    }
+    
     
     return NULL;
 }
